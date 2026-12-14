@@ -1,7 +1,7 @@
 # JF Router Control Toolkit
 © 2026 Naitik1208. <br>
 All rights reserved.
-Advanced modification and control methods for Jio Fiber ONT devices (JCOW404 / JCOW411)
+Advanced modification and control methods for Jio Fiber ONT devices (JCOW404 / JCOW407 / JCOW411)
 ---
 
 ## Overview
@@ -80,6 +80,7 @@ Refer to individual scripts for usage.
 
 ## Tested Devices
 - JCOW404  
+- JCOW407  
 - JCOW411  
 
 ---
